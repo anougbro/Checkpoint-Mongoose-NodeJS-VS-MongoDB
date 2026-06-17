@@ -1,0 +1,56 @@
+// Sample data for seeding the MongoDB database
+// You can use this data with the "Create Many" feature in the React UI
+// Just copy and paste this JSON into the textarea in the application
+
+[
+  {
+    "name": "Alice Johnson",
+    "age": 28,
+    "favoriteFoods": ["sushi", "pizza", "salad"]
+  },
+  {
+    "name": "Bob Smith",
+    "age": 35,
+    "favoriteFoods": ["hamburger", "burritos", "tacos"]
+  },
+  {
+    "name": "Charlie Brown",
+    "age": 32,
+    "favoriteFoods": ["pasta", "risotto", "pizza"]
+  },
+  {
+    "name": "Diana Martinez",
+    "age": 29,
+    "favoriteFoods": ["burritos", "enchiladas", "salsa"]
+  },
+  {
+    "name": "Evan Davis",
+    "age": 45,
+    "favoriteFoods": ["steak", "hamburger"]
+  },
+  {
+    "name": "Fiona White",
+    "age": 26,
+    "favoriteFoods": ["sushi", "ramen", "dumplings"]
+  },
+  {
+    "name": "George Wilson",
+    "age": 38,
+    "favoriteFoods": ["burritos", "pizza", "nachos"]
+  },
+  {
+    "name": "Hannah Lee",
+    "age": 31,
+    "favoriteFoods": ["salad", "sushi", "pasta"]
+  },
+  {
+    "name": "Isaac Garcia",
+    "age": 42,
+    "favoriteFoods": ["hamburger", "hot dogs"]
+  },
+  {
+    "name": "Julia Anderson",
+    "age": 27,
+    "favoriteFoods": ["burritos", "quesadillas", "tacos"]
+  }
+]
